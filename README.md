@@ -42,17 +42,17 @@ Available Tags / 可用 Tags:
 
 | Tag | Status | Sync Time (UTC) | Digest |
 |---|---|---|---|
-| `latest` | ⏭️ Skipped (Identical digest) | 2026-12-03 22:18:46 | <details><summary>`sha256:f9b724...ff90f4`</summary>`sha256:f9b7242693175e4f78ebc2e2a8d531ab774b8e1ec8acdd0859c4c9b166ff90f4`</details> |
-| `slim` | ⏭️ Skipped (Identical digest) | 2026-12-03 22:18:49 | <details><summary>`sha256:f9b724...ff90f4`</summary>`sha256:f9b7242693175e4f78ebc2e2a8d531ab774b8e1ec8acdd0859c4c9b166ff90f4`</details> |
-| `main` | ⏭️ Skipped (Identical digest) | 2026-12-03 22:18:51 | <details><summary>`sha256:f9b724...ff90f4`</summary>`sha256:f9b7242693175e4f78ebc2e2a8d531ab774b8e1ec8acdd0859c4c9b166ff90f4`</details> |
-| `main-slim` | ⏭️ Skipped (Identical digest) | 2026-12-03 22:18:53 | <details><summary>`sha256:f9b724...ff90f4`</summary>`sha256:f9b7242693175e4f78ebc2e2a8d531ab774b8e1ec8acdd0859c4c9b166ff90f4`</details> |
-| `main-amd64` | ⏭️ Skipped (Identical digest) | 2026-12-03 22:18:55 | <details><summary>`sha256:3155ed...818815`</summary>`sha256:3155ed66e285d3981e0a4afa8246b3112db84642ce5ff961066baf53c4818815`</details> |
-| `main-arm64` | ⏭️ Skipped (Identical digest) | 2026-12-03 22:18:57 | <details><summary>`sha256:607474...20f0f4`</summary>`sha256:607474f96d0dfefb715444375b963fa845456603f9c916a51b1d55712620f0f4`</details> |
-| `main-slim-amd64` | ⏭️ Skipped (Identical digest) | 2026-12-03 22:18:59 | <details><summary>`sha256:115d71...e0cc05`</summary>`sha256:115d7122896cbdd0a858be4a9e04847094917f38246ff362afd0e859bae0cc05`</details> |
-| `main-slim-arm64` | ⏭️ Skipped (Identical digest) | 2026-12-03 22:19:01 | <details><summary>`sha256:67f770...0d0df5`</summary>`sha256:67f770ca19ae7a580549e6b1ccf714fabf7c4cf10a1ddffdee56df3dde0d0df5`</details> |
+| `latest` | ⏭️ Skipped (Identical digest) | 2026-12-03 22:28:49 | <details><summary>`sha256:f9b724...ff90f4`</summary>`sha256:f9b7242693175e4f78ebc2e2a8d531ab774b8e1ec8acdd0859c4c9b166ff90f4`</details> |
+| `slim` | ⏭️ Skipped (Identical digest) | 2026-12-03 22:28:54 | <details><summary>`sha256:f9b724...ff90f4`</summary>`sha256:f9b7242693175e4f78ebc2e2a8d531ab774b8e1ec8acdd0859c4c9b166ff90f4`</details> |
+| `main` | ⏭️ Skipped (Identical digest) | 2026-12-03 22:28:58 | <details><summary>`sha256:f9b724...ff90f4`</summary>`sha256:f9b7242693175e4f78ebc2e2a8d531ab774b8e1ec8acdd0859c4c9b166ff90f4`</details> |
+| `main-slim` | ⏭️ Skipped (Identical digest) | 2026-12-03 22:29:01 | <details><summary>`sha256:f9b724...ff90f4`</summary>`sha256:f9b7242693175e4f78ebc2e2a8d531ab774b8e1ec8acdd0859c4c9b166ff90f4`</details> |
+| `main-amd64` | ⏭️ Skipped (Identical digest) | 2026-12-03 22:29:04 | <details><summary>`sha256:3155ed...818815`</summary>`sha256:3155ed66e285d3981e0a4afa8246b3112db84642ce5ff961066baf53c4818815`</details> |
+| `main-arm64` | ⏭️ Skipped (Identical digest) | 2026-12-03 22:29:07 | <details><summary>`sha256:607474...20f0f4`</summary>`sha256:607474f96d0dfefb715444375b963fa845456603f9c916a51b1d55712620f0f4`</details> |
+| `main-slim-amd64` | ⏭️ Skipped (Identical digest) | 2026-12-03 22:29:10 | <details><summary>`sha256:115d71...e0cc05`</summary>`sha256:115d7122896cbdd0a858be4a9e04847094917f38246ff362afd0e859bae0cc05`</details> |
+| `main-slim-arm64` | ⏭️ Skipped (Identical digest) | 2026-12-03 22:29:13 | <details><summary>`sha256:67f770...0d0df5`</summary>`sha256:67f770ca19ae7a580549e6b1ccf714fabf7c4cf10a1ddffdee56df3dde0d0df5`</details> |
 
-Last synced(UTC): 2026-12-03 22:19:03
+Last synced(UTC): 2026-12-03 22:29:16
 
-最后同步(北京时间): 2026-12-04 06:19:03
+最后同步(北京时间): 2026-12-04 06:29:16
 
 <!-- placeholder-end -->
